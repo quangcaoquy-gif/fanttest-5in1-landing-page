@@ -1,0 +1,6 @@
+# Ignore PDF documents & OS/tooling metadata (web source only)
+*.pdf
+.vercel
+.DS_Store
+Thumbs.db
+desktop.ini
